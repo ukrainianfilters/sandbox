@@ -1,0 +1,3 @@
+# [Hosts]
+# Title: Ukrainian Ad & Privacy Filters
+# Description: Filter list designed to remove ads from Ukrainian websites, block trackers, harmful scripts and malicious web resources (phishing, online fraud, malware, and more)

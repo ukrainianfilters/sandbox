@@ -1,0 +1,3 @@
+! [Adblock Plus 4.20]
+! Title: Ukrainian Ad & Privacy Filters: Comments
+! Description: Removes comments from Ukrainian websites
